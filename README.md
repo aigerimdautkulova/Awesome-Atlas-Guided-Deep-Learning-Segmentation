@@ -1,10 +1,6 @@
 # Awesome-Atlas-Guided-Deep-Learning-Segmentation
 Curated papers and resources on atlas-guided deep learning for medical image segmentation.
 
-# Awesome Atlas-Guided Deep Learning Segmentation
-
-Curated papers, code repositories, and resources on the use of anatomical atlases, probabilistic priors, spatial priors, and atlas-based constraints in deep learning for medical image segmentation.
-
 ## Motivation
 
 Anatomical atlases provide useful spatial and structural prior information for medical image segmentation. In deep learning, atlases can be used as additional input channels, spatial probability maps, attention guidance, registration targets, loss constraints, or jointly learned representations.
